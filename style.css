@@ -373,6 +373,150 @@ body {
     }
 }
 
+/* ================================= */
+/* ESTILOS PROJETOS                  */
+
+:root {
+    --azul-escuro: #174A8B;
+    --azul-claro: #65A9E0;
+    --azul-medio: #2878BD;
+    --branco-azulado: #EAF4FF;
+}
+ /* Estilos gerais e janela */
+
+
+/* overflow - quando o conteudo ultrapassa o tamanho da janela, ele cria uma barra de rolagem 
+box-shadow - quando há uma sombra ao redor do elemento */
+
+
+.conteudo {
+    padding: 18px;
+}
+
+
+/* fala no terminal */
+.instrucao {
+    font-family: monospace;
+    margin-bottom: 20px;
+    color: var(--azul-escuro);
+}
+
+/* Estilos dos cards e elementos internos
+transition - quando há uma transição suave entre estados 
+display - elemento encima e embaixo ou um ao lado do outro*/
+.card {
+    background: var(--branco-azulado);
+    border: 2px solid var(--azul-escuro);
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 12px;
+    box-shadow: 0 3px 0 var(--azul-escuro);
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    transition: 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    background: var(--azul-claro);
+}
+
+
+/* place-items - centraliza o conteúdo dentro do grid */
+.icone {
+    min-width: 50px;
+    height: 50px;
+    background: var(--azul-claro);
+    border: 2px solid var(--azul-escuro);
+    border-radius: 8px;
+    display: grid;
+    place-items: center;
+    font-size: 25px;
+}
+
+.texto {
+    flex: 1;
+    min-width: 0;
+}
+
+
+/*flex-wrap - quando o conteúdo não cabe na tela, ele quebra para a próxima linha*/
+.titulo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 7px;
+}
+
+.titulo h3 {
+    font-size: 19px;
+    color: var(--azul-escuro);
+}
+
+.arquivo {
+    font-family: monospace;
+    font-size: 13px;
+    color: var(--azul-medio);
+}
+
+.descricao {
+    font-size: 16px;
+    line-height: 1.5;
+    color: var(--azul-escuro);
+    margin-bottom: 8px;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.tag {
+    background: var(--azul-claro);
+    border: 1px solid var(--azul-medio);
+    border-radius: 20px;
+    padding: 4px 12px;
+    font-family: monospace;
+    font-size: 12px;
+    color: var(--azul-escuro);
+}
+
+/* LINKS DOS PROJETOS */
+
+.links-jogos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+ 
+.link-jogo {
+    text-decoration: none;
+    color: var(--azul-escuro);
+    background: var(--azul-claro);
+    border: 1px solid var(--azul-medio);
+    border-radius: 20px;
+    padding: 6px 13px;
+    font-family: monospace;
+    font-size: 13px;
+
+}
+
+.link-jogo:hover {
+    background: var(--azul-escuro);
+    color: var(--branco-azulado);
+    transform: translateY(-2px);
+}
+
+.seta {
+    font-size: 28px;
+    color: var(--azul-medio);
+}
+
 
 /* ================================= */
 /* ADIÇÃO: JANELA CONTATO             */

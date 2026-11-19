@@ -9,6 +9,7 @@ function abrir(opcao) {
     if (opcao == "Sobre Nós") {
         janela.style.display = "none";
         document.getElementById("janelaContato").style.display = "none";
+         document.getElementById("janelaProjetos").style.display = "none";
         document.getElementById("janelaSobre").style.display = "flex";
         return;
     }
@@ -17,7 +18,16 @@ function abrir(opcao) {
     if (opcao == "Contato") {
         janela.style.display = "none";
         document.getElementById("janelaSobre").style.display = "none";
+         document.getElementById("janelaProjetos").style.display = "none";
         document.getElementById("janelaContato").style.display = "flex";
+        return;
+    }
+
+     if (opcao == "Projetos") {
+        janela.style.display = "none";
+        document.getElementById("janelaSobre").style.display = "none";
+        document.getElementById("janelaContato").style.display = "none";
+        document.getElementById("janelaProjetos").style.display = "flex";
         return;
     }
 
@@ -65,6 +75,10 @@ function fecharSobre() {
 // Fechar janela Contato
 function fecharContato() {
     document.getElementById("janelaContato").style.display = "none";
+}
+
+function fecharProjeto(){
+    document.getElementById("janelaProjetos").style.display = "none";
 }
 
 
