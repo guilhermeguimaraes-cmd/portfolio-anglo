@@ -17,25 +17,52 @@ body {
     background-repeat: no-repeat;
 }
 
+
 /* Ícones */
 
-.icone {
-    width: 100px;
-    text-align: center;
-    margin: 10px;
-    cursor: pointer;
-    display: inline-block;
-    vertical-align: top;
+.desktop {
+    height: 92vh;
+    position: relative;
+    overflow: hidden;
+
+    background-image: url("wallpaper-anglo.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
-/* Emoji */
+.icone {
+    width: 85px;
+    height: 92px;
+    margin: 5px;
+    cursor: pointer;
+
+    background-color: #65a9e5;
+    border: 2px solid #2878bd;
+    border-radius: 8px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    box-sizing: border-box;
+}
 
 .emoji {
-    font-size: 35px;
-    margin-bottom: 5px;
+    font-size: 30px;
+    margin: 0 0 5px 0;
+    line-height: 1;
 }
 
-/* Nome abaixo do emoji */
+.nome-icone {
+    color: white;
+    font-size: 11px;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
 
 .nome-icone {
     color: #f8f9fa;
